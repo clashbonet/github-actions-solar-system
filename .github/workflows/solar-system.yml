@@ -54,6 +54,9 @@ jobs:
 
   docker:
       name: docker
+      needs:
+       - code-coverage
+       - unit-testing
       runs-on: ubuntu-latest
       steps:
       - name: Checkout Repository
