@@ -68,4 +68,4 @@ jobs:
         uses: docker/build-push-action@v7.4.0
         with:
           push: true 
-          tags: ghcr.io/{githubUsername}/solar-system:{githubSHA}
+          tags: ghcr.io/clashbonnet/solar-system:${{ github.sha }}
