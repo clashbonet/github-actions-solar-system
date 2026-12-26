@@ -67,4 +67,4 @@ jobs:
       - name: Docker push
         uses: docker/build-push-action@v7.4.0
         with:
-          tags: ghcr.io/{githubUsername}/solar-system:{githubSHA}
+          push: ghcr.io/{githubUsername}/solar-system:{githubSHA}
